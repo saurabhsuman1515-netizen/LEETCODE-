@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -18,4 +19,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0125-valid-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
