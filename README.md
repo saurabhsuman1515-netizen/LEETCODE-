@@ -20,4 +20,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0125-valid-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
