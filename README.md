@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 ## Two Pointers
 |  |
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0476-number-complement](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0476-number-complement) |
+## Simulation
+|  |
+| ------- |
+| [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
 <!---LeetCode Topics End-->
