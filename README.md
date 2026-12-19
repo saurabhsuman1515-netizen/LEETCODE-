@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0349-intersection-of-two-arrays) |
 | [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
+| [0643-maximum-average-subarray-i](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0643-maximum-average-subarray-i) |
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0050-powx-n) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
