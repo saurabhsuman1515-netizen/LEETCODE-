@@ -10,13 +10,21 @@ public:
         //     }
         // }
         // return false;
-        unordered_set<int> a;
-        for(int i=0;i<n;i++){
-            if(a.find(nums[i])!=a.end()){
-                return true;
-            }
-            a.insert(nums[i]);
-        }
-        return false;
+
+
+        // unordered_set<int> a;
+        // for(int i=0;i<n;i++){
+        //     if(a.find(nums[i])!=a.end()){
+        //         return true;
+        //     }
+        //     a.insert(nums[i]);
+        // }
+        // return false;
+
+
+
+        unordered_set<int> st(nums.begin(), nums.end());
+
+        return st.size() != n;
     }
 };
