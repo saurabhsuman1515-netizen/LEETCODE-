@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0349-intersection-of-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
 | [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
