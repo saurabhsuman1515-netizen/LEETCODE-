@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0643-maximum-average-subarray-i) |
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
+| [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
+| [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
 ## Sorting
 |  |
 | ------- |
