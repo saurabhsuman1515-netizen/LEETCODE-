@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
