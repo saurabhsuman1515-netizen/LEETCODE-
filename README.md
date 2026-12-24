@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0319-bulb-switcher) |
 ## Hash Table
 |  |
 | ------- |
@@ -107,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
