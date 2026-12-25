@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0041-first-missing-positive) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0125-valid-palindrome) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0011-container-with-most-water) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
