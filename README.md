@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3110-score-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3498-reverse-degree-of-a-string) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0495-teemo-attacking](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0495-teemo-attacking) |
 | [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3498-reverse-degree-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
