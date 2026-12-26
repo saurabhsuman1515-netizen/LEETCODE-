@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
