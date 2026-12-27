@@ -1,0 +1,17 @@
+class Solution {
+public:
+    vector<int> transformArray(vector<int>& nums) {
+        vector<int>result;
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]%2==0){
+                nums[i]=0;
+            }
+            else{
+                nums[i]=1;
+            }
+        result.push_back(nums[i]);
+        sort(result.begin(),result.end());
+        }
+        return result;
+    }
+};
