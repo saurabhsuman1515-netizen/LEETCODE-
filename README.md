@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3467-transform-array-by-parity](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3467-transform-array-by-parity) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0349-intersection-of-two-arrays) |
+| [3467-transform-array-by-parity](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [3467-transform-array-by-parity](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
