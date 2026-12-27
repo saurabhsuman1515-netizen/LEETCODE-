@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0643-maximum-average-subarray-i) |
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1920-build-array-from-permutation](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0349-intersection-of-two-arrays) |
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0349-intersection-of-two-arrays) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3467-transform-array-by-parity](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
@@ -135,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0319-bulb-switcher) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
