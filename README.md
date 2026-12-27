@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3498-reverse-degree-of-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
