@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3898-find-the-degree-of-each-vertex) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -142,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
