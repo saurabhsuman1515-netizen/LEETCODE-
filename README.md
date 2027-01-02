@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/0125-valid-palindrome) |
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1796-second-largest-digit-in-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1002-find-common-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/1796-second-largest-digit-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3668-restore-finishing-order) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/saurabhsuman1515-netizen/LEETCODE-/tree/master/3760-maximum-substrings-with-distinct-start) |
